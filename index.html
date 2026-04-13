@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Mantu ❤️</title>
+
+    <!-- Stylish Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="love-bg"></div>
+
+<audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <h1 class="title1">Mantu, do you love me? ❤️</h1>
+    <button class="btn yes" onclick="goPage2()">YES 💖</button>
+    <button class="btn no" id="noBtn">NO 😈</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <h2 class="title2">Love you too Mantuuu ❤️</h2>
+
+    <h3 class="count-title">Countdown to Your Birthday 🎂</h3>
+    <div id="countdown"></div>
+
+    <div id="photo-area"></div>
+
+    <div class="bottom">
+        <p class="question">Do you want to see some crazy lines? 😏</p>
+        <button class="btn yes" onclick="goPage3()">YES</button>
+    </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <div id="lines"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
